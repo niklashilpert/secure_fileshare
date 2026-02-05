@@ -3,7 +3,6 @@ use clap::Parser;
 use crate::cmd::{SecureFileShare, Command};
 
 mod server;
-mod packet;
 mod cmd;
 mod send;
 mod recv;

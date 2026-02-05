@@ -1,5 +1,5 @@
 
-use clap::{arg, command, Args, Parser};
+use clap::{Args, Parser};
 
 #[derive(Parser)]
 #[command(name = "sfs")]
